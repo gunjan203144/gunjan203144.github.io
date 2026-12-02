@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Gunjan Pandey</title>
+    <!--
+      Single Page Apps for GitHub Pages
+      GitHub Pages serves this 404 page for any unknown path (for example a
+      refreshed deep link like /writing/some-essay). This script rewrites the
+      path into a query string and redirects to the site root, where the small
+      companion script in index.html turns it back into the real route before
+      React Router loads. Technique by rafgraph (spa-github-pages), MIT.
+      pathSegmentsToKeep is 0 for a user site served at the domain root.
+    -->
+    <script type="text/javascript">
+      var pathSegmentsToKeep = 0;
+      var l = window.location;
+      l.replace(
+        l.protocol + '//' + l.hostname + (l.port ? ':' + l.port : '') +
+        l.pathname.split('/').slice(0, 1 + pathSegmentsToKeep).join('/') + '/?/' +
+        l.pathname.slice(1).split('/').slice(pathSegmentsToKeep).join('/').replace(/&/g, '~and~') +
+        (l.search ? '&' + l.search.slice(1).replace(/&/g, '~and~') : '') +
+        l.hash
+      );
+    </script>
+  </head>
+  <body>
+  </body>
+</html>
